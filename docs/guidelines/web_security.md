@@ -286,6 +286,7 @@ Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
 
 - [MDN on HTTP Strict Transport Security](https://developer.mozilla.org/docs/Web/Security/HTTP_strict_transport_security)
 - [RFC6797: HTTP Strict Transport Security (HSTS)](https://tools.ietf.org/html/rfc6797)
+- [HTTP Security Headers: Guide to CSP, HSTS and Bypass](https://en.hackita.it/articoli/security-headers/) - practical testing and configuration guidance for HSTS, CSP, X-Frame-Options, Referrer-Policy, and related response headers.
 
 ## HTTP Redirections
 
